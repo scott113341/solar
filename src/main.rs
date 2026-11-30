@@ -1,6 +1,10 @@
-mod helpers;
+mod format;
+mod geolocation;
+mod sun;
 
-use crate::helpers::*;
+use crate::format::{fmt_hr_min, fmt_min_sec, pct_progress_bar};
+use crate::geolocation::geolocate;
+use crate::sun::{day_over_day_change, pct_year_progress, sunrise_sunset};
 use bitbar::{ContentItem, Menu, MenuItem};
 use chrono::{DateTime, Local, NaiveDate, TimeZone, Utc};
 use circadia::GlobalPosition;
